@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+ol li:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 15px yellow;
+    background: rgba(255,255,0,0.2);
+}
+</style>
+    <title>TM LUCIFER - HTML Expert</title>
+</head>
+<body>
+
+<style>
+    body { 
+        background-color: black; 
+        color: yellow; 
+        text-align: center; 
+        font-family: Arial;
+    }
+    h1 { 
+        color: white; 
+        font-size: 35px;
+    }
+    ul {
+        display: inline-block;
+        text-align: left;
+    }
+</style>
+
+<h1>Finally I make my first website🎉💀</h1>
+<p>This is my first website</p>
+
+<ul>
+    <li>FREE FIRE IS THE BEST GAME EVER</li>
+    <li>YOU HAVE TO TRY THIS</li>
+    <li>BEST BATTLEROYAL GAME</li>
+</ul>
+
+
+
+<button onclick="window.open('https://www.youtube.com')" 
+        style="background-color:red; 
+               color:white; 
+               padding:15px 30px; 
+               font-size:20px; 
+               border:none; 
+               border-radius:10px;">
+     YouTube Kholo
+</button>
+
+<br><br>
+<p><b>I am a html expert 🔥</b></p>
+<hr>
+
+
+
+<h2>PRO TIPS FOR FREE FIRE PLAYERS</h2>
+
+  <p>PRO TIPS FOR PRO PLAYERS</p>
+<style>
+    body {
+        background-color: black;
+        color: yellow;
+        text-align: center;
+        font-family: Arial;
+    }
+    
+    /* h1 ka style alag */
+    h1 {
+        color: white;        /* Safed rang */
+        font-size: 35px;     /* Bada size */
+        text-shadow: 0 0 10px red;  /* Laal glow */
+    }
+    
+    /* h2 ka style alag */
+    h2 {
+        color: yellow;       /* Peela rang */
+        font-size: 30px;     /* Thoda chota */
+        text-shadow: 0 0 10px white; /* Safed glow */
+    }
+    
+    ul, ol {
+        display: inline-block;
+        text-align: left;
+    }
+</style>
+<ol>
+    <li>JUMP WHILE RUNNING</li>
+    <li>SITUP WHILE USING MEDIKIT</li>
+    <li>USE MAP</li>
+    <li>USE BACKPACK</li>
+    <li>MAKE YOUR SENSI BETTER</li>
+</ol>
+<button onclick="booyahEffect()" 
+    style="background: linear-gradient(red, black); 
+           color:yellow; 
+           padding:15px 30px; 
+           font-size:22px; 
+           border:3px solid yellow; 
+           border-radius:50px;
+           box-shadow: 0 0 20px red;">
+    BOOYAH! 🔥💀
+</button>
+
+<script>
+function booyahEffect() {
+    alert("BOOYAH! TM LUCIFER ON TOP! 👑");
+    document.body.style.background = "linear-gradient(black, red)";
+}
+</script>
+
+<hr>
+<h2 style="color:yellow; text-shadow:0 0 10px white;">TM LUCIFER KA CONTROL PANEL 😈</h2>
+
+<!-- 1. NAAM WALA INPUT -->
+<input type="text" id="playerName" placeholder="Apna naam likh Pro" 
+    style="padding:10px; font-size:18px; border-radius:10px; border:3px solid yellow; text-align:center;">
+<button onclick="welcomePlayer()" 
+    style="background:orange; color:black; padding:10px 20px; font-size:18px; border:none; border-radius:10px; margin-left:10px;">
+    ENTER GAME 🎮
+</button>
+<h3 id="welcomeText" style="color:white; text-shadow:0 0 10px red;"></h3>
+
+<br>
+
+<!-- 2. KILL COUNTER -->
+<h3 style="color:white;">KILLS: <span id="kills" style="color:yellow; font-size:40px; text-shadow:0 0 15px red;">0</span> 💀</h3>
+<button onclick="addKill()" 
+    style="background: linear-gradient(red, black); color:yellow; padding:15px 30px; font-size:20px; border:3px solid yellow; border-radius:50px; box-shadow: 0 0 20px red;">
+    +1 HEADSHOT 🔥
+</button>
+
+<br><br>
+
+<!-- 3. MUSIC BUTTON -->
+<button onclick="playMusic()" 
+    style="background:green; color:white; padding:15px 30px; font-size:18px; border:none; border-radius:10px;">
+    PLAY BOOYAH MUSIC 🎵
+</button>
+
+<audio id="bgMusic" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    // 1. NAAM WALA FUNCTION
+    function welcomePlayer() {
+        let name = document.getElementById("playerName").value;
+        if(name == "") {
+            alert("Naam to likh bhai Noob 😭");
+        } else {
+            document.getElementById("welcomeText").innerHTML = "WELCOME " + name + " - TM LUCIFER KI TEAM ME 👑💀";
+            alert("BOOYAH! " + name + " is now PRO 🔥");
+        }
+    }
+
+    // 2. KILL COUNTER WALA FUNCTION
+    let kills = 0;
+    function addKill() {
+        kills = kills + 1;
+        document.getElementById("kills").innerHTML = kills;
+        
+        if(kills == 5) {
+            alert("5 KILLS! TM LUCIFER RAMPAGE MODE 🔥💀");
+            document.body.style.background = "linear-gradient(black, orange)";
+        }
+        if(kills == 10) {
+            alert("10 KILLS! BOOYAH! TM LUCIFER LEGEND 👑💀");
+            document.body.style.background = "linear-gradient(red, yellow)";
+            document.getElementById("mainTitle").innerHTML = "TM LUCIFER - BOOYAH GOD 👑";
+        }
+    }
+
+    // 3. MUSIC WALA FUNCTION
+    let music = document.getElementById("bgMusic");
+    let musicPlaying = false;
+    function playMusic() {
+        if(musicPlaying == false) {
+            music.play();
+            musicPlaying = true;
+            alert("BOOYAH MUSIC ON 🎵🔥");
+        } else {
+            music.pause();
+            musicPlaying = false;
+            alert("Music Band 💀");
+        }
+    }
+</script>
+
+<hr>
+<h2 style="color:yellow; text-shadow:0 0 15px red;">BOOYAH SPAM MODE 🔥💀</h2>
+
+<button onclick="playBooyah()" 
+    style="background: linear-gradient(#ff0000, #8b0000); 
+           color:yellow; 
+           padding:20px 40px; 
+           font-size:25px; 
+           border:4px solid yellow; 
+           border-radius:50%; 
+           box-shadow: 0 0 30px red;
+           cursor: pointer;
+           font-weight:bold;">
+    BOOYAH!<br>💀🔥
+</button>
+
+<p style="color:white;">Total Booyah: <span id="booyahCount" style="color:yellow; font-size:30px; text-shadow:0 0 10px red;">0</span></p>
+
+<!-- BOOYAH SOUND - Real Free Fire wala -->
+<audio id="booyahSound">
+    <source src="https://www.myinstants.com/media/sounds/free-fire-booyah.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    let booyahCounter = 0;
+    let sound = document.getElementById("booyahSound");
+    
+    function playBooyah() {
+        // Sound ko shuru se bajao har baar
+        sound.currentTime = 0;
+        sound.play();
+        
+        // Counter badhao
+        booyahCounter = booyahCounter + 1;
+        document.getElementById("booyahCount").innerHTML = booyahCounter;
+        
+        // Button ko flash kar
+        let btn = event.target;
+        btn.style.transform = "scale(0.9)";
+        btn.style.boxShadow = "0 0 50px yellow";
+        setTimeout(function(){
+            btn.style.transform = "scale(1)";
+            btn.style.boxShadow = "0 0 30px red";
+        }, 100);
+        
+        // 10 Booyah pe special effect
+        if(booyahCounter == 10) {
+            alert("10 BOOYAH! TM LUCIFER UNSTOPPABLE 🔥👑💀");
+            document.body.style.animation = "shake 0.5s";
+        }
+        if(booyahCounter == 25) {
+            alert("25 BOOYAH! BHAI TU TO GOD HAI 😈💀");
+            document.getElementById("mainTitle").innerHTML = "TM LUCIFER - BOOYAH EMPEROR 👑";
+        }
+    }
+</script>
+
+<style>
+@keyframes shake {
+    0% { transform: translate(5px, 5px); }
+    25% { transform: translate(-5px, -5px); }
+    50% { transform: translate(5px, -5px); }
+    75% { transform: translate(-5px, 5px); }
+    100% { transform: translate(0, 0); }
+}
+</style>
+
+<button onclick="askToOpenFF()" 
+    style="background: linear-gradient(red, black); 
+           color:yellow; 
+           padding:20px 40px; 
+           font-size:22px; 
+           border:3px solid yellow; 
+           border-radius:15px;
+           box-shadow: 0 0 20px red;
+           cursor:pointer;">
+    PLAY FREE FIRE 🔥💀
+</button>
+
+<hr>
+
+<h3 style="color:yellow; text-shadow:0 0 15px red; font-size:28px;">
+    
+</h3>
+
+<hr>
+<h3 style="color:yellow; text-shadow:0 0 15px red; font-size:28px; text-align:center;">
+    TM LUCIFER KE PRO WEAPONS 🔥💀👑
+</h3>
+
+<ol style="color:white; 
+           font-size:20px; 
+           text-shadow:0 0 5px yellow; 
+           line-height:35px;
+           border:3px solid red; 
+           border-radius:15px; 
+           padding:20px 40px; 
+           box-shadow:0 0 30px red; 
+           background:rgba(255,0,0,0.1);
+           margin:20px;">
+    <li><b style="color:red;">M1887</b> - 2 Tap Shotgun King 💀</li>
+    <li><b style="color:orange;">AK47</b> - Damage Beast 🔥</li>
+    <li><b style="color:yellow;">MP40</b> - Close Range God 😈</li>
+    <li><b style="color:cyan;">AWM</b> - One Shot One Kill Sniper 👑</li>
+    <li><b style="color:lime;">SCAR</b> - Stability King ⚡</li>
+    <li><b style="color:pink;">M1014</b> - Room Clear Shotgun 💣</li>
+    <li><b style="color:purple;">Groza</b> - Airdrop Wala Danger 🎯</li>
+    <li><b style="color:gold;">UMP</b> - Armor Penetration OP 💥</li>
+    <li><b style="color:skyblue;">M4A1</b> - No Recoil Pro 🎮</li>
+    <li><b style="color:silver;">Desert Eagle</b> - Pistol Headshot King 🤯</li>
+    <li><b style="color:violet;">Kar98k</b> - Quick Scope Sniper 🏹</li>
+    <li><b style="color:crimson;">FAMAS</b> - 3 Round Burst 🔥</li>
+    <li><b style="color:teal;">M249</b> - 100 Round Machine Gun 😭</li>
+    <li><b style="color:coral;">Vector</b> - Fastest SMG ⚡</li>
+    <li><b style="color:magenta;">M60</b> - Squad Wipe Machine 💀</li>
+</ol>
+
+<hr>
+
+<h4>ALL FAVOURITE CHARACTERS OF TM LUCIFER</h4>
+
+<h4 style="color:gold; text-shadow:0 0 5px red; font-size:18px; padding:5px 10px; border:2px solid gold; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  ADAM 👑 - Ability: Tree of Life 🔥 | Online: Squad HP +8% ⚡
+</h4>
+
+<h4 style="color:cyan; text-shadow:0 0 5px blue; font-size:18px; padding:5px 10px; border:2px solid cyan; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  LAURA 🎯 - Ability: Sniper Scope 💀 | Online: Accuracy +5% 🔫
+</h4>
+
+<h4 style="color:orange; text-shadow:0 0 5px yellow; font-size:18px; padding:5px 10px; border:2px solid orange; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  DJ ALOK 🎵 - Ability: Drop the Beat ⚡ | Online: Speed +10% 🏃‍♂️
+</h4>
+
+<h4 style="color:lime; text-shadow:0 0 5px green; font-size:18px; padding:5px 10px; border:2px solid lime; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  KAYLA ⚔️ - Ability: Magic Shield 💫 | Online: Shield +15% 🔒
+</h4>
+
+<h4 style="color:pink; text-shadow:0 0 5px purple; font-size:18px; padding:5px 10px; border:2px solid pink; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  NIKKIE 💃 - Ability: Destroya 💣 | Online: Damage +5% 🔥
+</h4>
+
+<h4 style="color:yellow; text-shadow:0 0 5px gold; font-size:18px; padding:5px 10px; border:2px solid yellow; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  MAX 🏃‍♂️ - Ability: Run it back ⚡ | Online: Speed +15% 💨
+</h4>
+
+<h4 style="color:violet; text-shadow:0 0 5px magenta; font-size:18px; padding:5px 10px; border:2px solid violet; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  K 🔪 - Ability: Jujutsu ⚔️ | Online: EP +10% ⚡
+</h4>
+
+<h4 style="color:teal; text-shadow:0 0 5px cyan; font-size:18px; padding:5px 10px; border:2px solid teal; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  OLIVIA 💖 - Ability: Heal Squad 💉 | Online: HP +10% 🏥
+</h4>
+
+<h4 style="color:red; text-shadow:0 0 5px crimson; font-size:18px; padding:5px 10px; border:2px solid red; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  MUNDO 🤯 - Ability: Crazy Shots 💀 | Online: Damage +8% 🔫
+</h4>
+
+<h4 style="color:silver; text-shadow:0 0 5px gray; font-size:18px; padding:5px 10px; border:2px solid silver; border-radius:8px; background:rgba(0,0,0,0.5); margin:5px 0;">
+  HAYATO 🔥 - Ability: Bushido ⚔️ | Online: HP +5% 💀
+</h4>
+
+ <hr>
+<h5>TM LUCIFER YOUTUBE CHANNEL</h5>
+
+<p>HELLO MY SUBSCRIBERS</br></p>
+
+<ol>
+   <li>Hello my SUBSCRIBERS</li>
+   <li>This is my new website</li>
+   <li>Thats my youtube channel </li>
+   <li>Y_2_K OFFICIAL</li>
+<hr>
+<h5 style="color:gold; text-align:center; text-shadow:0 0 15px red; font-size:24px; 
+           padding:10px; border:3px solid gold; border-radius:12px; 
+           background:linear-gradient(45deg, #000, #434343); 
+           box-shadow:0 0 20px gold; margin:15px 0;">
+    TM LUCIFER YOUTUBE CHANNEL 👑💀🔥
+</h5>
+
+<p style="color:white; text-align:center; font-size:18px; text-shadow:0 0 5px gold;">
+    HELLO MY SUBSCRIBERS 💖<br>
+    Y_2_K OFFICIAL ⚡
+</p>
+
+<style>
+    ol li {
+        color: yellow;                  /* Peela rang */
+        font-size: 20px;                /* Thoda chota */
+        text-shadow: 0 0 10px white;    /* Safed glow */
+        margin: 8px 0;
+        padding: 5px;
+        border-left: 3px solid red;
+        background: rgba(255,215,0,0.1);
+    }
+    ol {
+        display: inline-block;
+        text-align: left;
+        border: 2px solid gold;
+        border-radius: 10px;
+        padding: 15px 30px;
+        box-shadow: 0 0 15px gold;
+</style>
+
+<hr>
+
+<h6>SUBSCRIBE MY YOUTUBE CHANNEL</h6>
+
+<h6 style="color:#FFD700; text-align:center; font-size:20px; 
+           text-shadow:0 0 10px red, 0 0 20px orange; 
+           padding:12px; border:2px dashed gold; border-radius:15px;
+           background:linear-gradient(90deg, #000000, #1a1a1a, #000000);
+           box-shadow:0 0 25px gold, inset 0 0 10px red;
+           margin:20px 0; letter-spacing:1px;">
+    🔥 SUBSCRIBE NOW 👑 
+    <a href="https://youtube.com/@Y2K-OFFICIAL-111" target="_blank" 
+       style="color:#FF0000; text-decoration:none; font-weight:bold;
+              text-shadow:0 0 10px #FF0000, 0 0 20px #FF4500;
+              animation: glow 1.5s infinite alternate;">
+        Y2K OFFICIAL 111 💀⚡
+    </a> 
+    🔥
+</h6>
+
+<style>
+@keyframes glow {
+    from { text-shadow:0 0 10px #FF0000, 0 0 20px #FF4500; }
+    to { text-shadow:0 0 20px #FF0000, 0 0 30px #FF4500, 0 0 40px #FF0000; }
+}
+</style>
+
+<hr>
+<hr>
+
+</html>
+</body>
